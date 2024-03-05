@@ -61,11 +61,11 @@ Welcome to the the-client-briefing-debriefing wiki!
 
 ## feedback debriefing
 
-Hoi Anne en het hele HvA TuMi Mundo team,
+> Hoi Anne en het hele HvA TuMi Mundo team,
 
-Ten eerste leuk om jullie ontmoet te hebben en te zien dat jullie interesse hebben in ons mooie project!. De debriefing ziet er goed uit en omvat alle zaken zoals besproken.
-We kijken uit naar 14 Maart!!
- 
-Groet,
- 
-Roy en Jaap
+> Ten eerste leuk om jullie ontmoet te hebben en te zien dat jullie interesse hebben in ons mooie project!. De debriefing ziet er goed uit en omvat alle zaken zoals besproken.
+> We kijken uit naar 14 Maart!!
+>  
+> Groet,
+>  
+> Roy en Jaap
